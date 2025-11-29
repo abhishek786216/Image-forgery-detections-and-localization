@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+albumentations
+opencv-python
+scikit-image
+numpy
+Pillow
+streamlit
+pandas
+matplotlib
+tqdm

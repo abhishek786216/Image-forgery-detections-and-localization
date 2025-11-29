@@ -1,0 +1,27 @@
+# Datasets
+CASIA2/
+forgery_model/data/casia2/
+
+# Checkpoints and large artifacts
+forgery_model/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+
+# Logs and outputs
+logs/
+outputs/
+runs/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
